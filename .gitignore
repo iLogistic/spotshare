@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.db
+
+# Env
+.env
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/**/build/
+*.apk
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+android/.kotlin/
+*.iml
+
+# Personal notes
+docs/
